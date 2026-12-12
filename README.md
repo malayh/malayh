@@ -6,10 +6,6 @@
  <img src="https://komarev.com/ghpvc/?username=malayh&color=0079fa&style=flat-square&label=PROFILE+VIEWS" alt="profile view counter">
 
 
-- 🌱 Currently building [Osuite](https://osuite.io)
-- 👯 I’m looking for fun things to do and fun conversations.
-- 💬 I am interested in ideas and putting them into practice. I love engineering.
-- 🥅 2025 Goals: Learn sales. 
 
 ### Connect with me:
 
@@ -24,13 +20,9 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Decision making](https://thehazarika.com/blog/decision-making/)
 - [How to work with me](https://thehazarika.com/blog/work-with-me)
 - [How to avoid context switching penalty : Productivity 101](https://thehazarika.com/blog/how-to-avoid-context-switching-penalty)
-- [6 Design Patterns you must know as a developer: Low Level Design Part #2](https://thehazarika.com/blog/programming/design-patterns-you-must-know/)
-- [RSA Cryptosystem](https://thehazarika.com/blog/programming/rsa-cryptosystem/)
-- [How to use SOLID as a framework to approach design problems: Low level design Part #1](https://thehazarika.com/blog/programming/how-to-use-solid-as-a-framework-to-approach-design-problems/)
-- [4 design mistakes you will make as software developer: Low level design, Part #0](https://thehazarika.com/blog/programming/design-mistakes-you-will-make-as-software-developer/)
-- [10 ideas to reverse engineer web apps : Web scraping 101](https://thehazarika.com/blog/programming/how-to-reverse-engineer-web-apps/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
